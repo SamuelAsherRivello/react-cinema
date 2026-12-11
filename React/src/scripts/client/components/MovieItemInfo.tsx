@@ -7,9 +7,10 @@ interface MovieItemInfoProps {
   movieItemInfoState: MovieItemInfoState;
   movieId: string;
   getImdbUrl: (imdbID: string) => string;
+  onViewTrailer?: () => void;
 }
 
-const MovieItemInfo: React.FC<MovieItemInfoProps> = ({ movieItemInfoState, movieId, getImdbUrl }) => {
+const MovieItemInfo: React.FC<MovieItemInfoProps> = ({ movieItemInfoState, movieId, getImdbUrl, onViewTrailer }) => {
   const getReviewerIcon = (reviewer: string) => 
     {
     switch (reviewer.toLowerCase()) {
@@ -44,6 +45,12 @@ const MovieItemInfo: React.FC<MovieItemInfoProps> = ({ movieItemInfoState, movie
             <a href={getImdbUrl(movieId)} target="_blank" rel="noopener noreferrer" className="read-more-btn">
               See Imdb.com
             </a>
+            {onViewTrailer && (
+              <button type="button" className="read-more-btn" onClick={(event) => {
+                event.stopPropagation();
+                onViewTrailer();
+              }}>View Trailer</button>
+            )}
           </>
         ) : (
           <p>{movieItemInfoState.content}</p>

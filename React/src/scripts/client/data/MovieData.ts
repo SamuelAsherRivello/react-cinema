@@ -274,7 +274,7 @@ export const MovieData: Movie[] = [
     "Year": "1968",
     "imdbID": "tt0063522",
     "Type": "movie",
-    "Poster": "https://www.rogerebert.com/wp-content/uploads/2024/03/Rosemarys-Baby.jpg",
+    "Poster": "https://upload.wikimedia.org/wikipedia/en/e/ef/Rosemarys_baby_poster.jpg",
     "meta": {
       "description": "A young couple trying for a baby moves into an aging, ornate apartment building on Central Park West, where they find themselves surrounded by peculiar neighbors.",
       "ratings": [
@@ -289,7 +289,7 @@ export const MovieData: Movie[] = [
     "Year": "2024",
     "imdbID": "tt2049403",
     "Type": "movie",
-    "Poster": "https://www.rogerebert.com/wp-content/uploads/2024/09/kKgQzkUCnQmeTPkyIwHly2t6ZFI-jpg.webp",
+    "Poster": "https://upload.wikimedia.org/wikipedia/en/b/ba/Beetlejuice_Beetlejuice_poster.jpg",
     "meta": {
       "description": "After a family tragedy, three generations of the Deetz family return home to Winter River. Still haunted by Beetlejuice, Lydia's life is turned upside down when her teenage daughter, Astrid, accidentally opens the portal to the Afterlife.",
       "ratings": [
@@ -376,7 +376,7 @@ export const MovieData: Movie[] = [
     "Year": "2024",
     "imdbID": "tt23292906",
     "Type": "movie",
-    "Poster": "https://www.rogerebert.com/wp-content/uploads/2024/07/MaXXXine.jpg",
+    "Poster": "https://upload.wikimedia.org/wikipedia/en/0/06/MaXXXine_%28poster%29.jpg",
     "meta": {
       "description": "Maxine continues her journey to stardom, following the events of X and Pearl.",
       "ratings": [
